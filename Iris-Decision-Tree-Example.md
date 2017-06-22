@@ -1,9 +1,11 @@
     ## If not done already, install package rpart using Tools | Install Packages
+    ## If not done already, install package rpart.plot using Tools | Install Packages
 
-    setwd("C:/Users/alfred.orlando/Desktop/Ed Files/Files/Data Mining/DecisionTree")
+    setwd("C:/Users/ed.orlando07/Desktop/DataScience/David Mease Videos/DecisionTree")
     getwd()
 
     library(rpart)
+    library(rpart.plot)
     train<-read.csv("IrisTrain.csv", header=TRUE)
     head(train)
 
@@ -20,9 +22,16 @@
     ## NOTE: This is the real test since this data
     ## was not a part of the original fitted set. 
     test <- read.csv("IrisTest.csv", header = TRUE)
-    y_test <- as.factor(test[,5])
-    x_test <- test[,1:4]
+    y_test <-as.factor(test[,5])
+    x_test <-test[,1:4]
     sum(y_test==predict(fit, x_test, type="class"))/length(y_test)
 
     ## Plots the decision tree
-    plot(fit)
+    rpart.plot(fit, box.palette=list("Blues"))
+
+    ## Export prediction values along with original test set
+    predictClass <- predict(fit, x_test, type="class")
+    df = data.frame(x_test, y_test, predictClass)
+    write.csv(df, file = "predictClass.csv")
+
+
