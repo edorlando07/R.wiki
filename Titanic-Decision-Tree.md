@@ -1,0 +1,38 @@
+    ## If not done already, install package rpart using Tools | Install Packages
+    ## If not done already, install package rpart.plot using Tools | Install Packages
+
+    setwd("C:/Users/alfred.orlando/Desktop/Ed Files/Files/Data Mining/DecisionTree")
+    getwd()
+
+    library(rpart)
+    library(rpart.plot)
+    train<-read.csv("TitanicTrain.csv", header=TRUE)
+    head(train)
+
+    ## Adds a column that includes a Cabin abbreviation
+    train$cabinAbbrev <-  ifelse(substr(train$Cabin, 1, 1) == "A", "A",
+                          ifelse(substr(train$Cabin, 1, 1) == "B", "B",
+                          ifelse(substr(train$Cabin, 1, 1) == "C", "C",
+                          ifelse(substr(train$Cabin, 1, 1) == "D", "D",
+                          ifelse(substr(train$Cabin, 1, 1) == "E", "E",
+                          ifelse(substr(train$Cabin, 1, 1) == "F", "F",
+                          ifelse(substr(train$Cabin, 1, 1) == "G", "G",
+                          ifelse(substr(train$Cabin, 1, 1) == "T", "T",
+                          ""))))))))
+    head(train)
+    train$cabinAbbrev
+
+    y <- as.factor(train[,2])
+    head(y)
+    x <- train[,c(3, 5:8, 10,12,13)]
+    head(x)
+    fit <- rpart(y~.,x)
+
+    ## Plots the decision tree
+    rpart.plot(fit, box.palette=list("Blues"))
+
+    ## Produces a prediction value based on the training set
+    ## NOTE: This will tend to be larger than when you use
+    ## against the test set.
+    predict(fit,x,type="class")
+    sum(y==predict(fit,x,type="class"))/length(y)
