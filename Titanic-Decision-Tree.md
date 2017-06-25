@@ -33,7 +33,10 @@
     fit <- rpart(y~.,x)
 
     ## Plots the decision tree
-    rpart.plot(fit, box.palette=list("Blues"))
+    rpart.plot(
+            fit, extra = 104, box.palette=list("GnBu"), 
+            branch.lty=3, shadow.col="gray", nn=TRUE
+            )
 
     ## Produces a prediction value based on the training set
     ## NOTE: This will tend to be larger than when you use
