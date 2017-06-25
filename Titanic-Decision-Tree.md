@@ -39,6 +39,8 @@
             branch.lty=3, shadow.col="gray", nn=TRUE
             )
 
+    ## The decision tree image can be found at http://rpubs.com/edorlando07/287255
+
     ## Produces a prediction value based on the training set
     ## NOTE: This will tend to be larger than when you use
     ## against the test set.
