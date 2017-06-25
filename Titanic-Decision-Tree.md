@@ -10,6 +10,9 @@
     train<-read.csv("TitanicTrain.csv", header=TRUE)
     head(train)
 
+    ## Changes Survived column from 0/1 to Died/Survived
+    train$Survived <- ifelse(train$Survived == 0, "Died", "Survived")
+    
     ## Adds a column that includes a Cabin abbreviation
     train$cabinAbbrev <-  ifelse(substr(train$Cabin, 1, 1) == "A", "A",
                           ifelse(substr(train$Cabin, 1, 1) == "B", "B",
