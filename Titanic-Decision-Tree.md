@@ -1,3 +1,4 @@
+    ## Great resource on rpart.plot    http://www.milbo.org/rpart-plot/prp.pdf
     ## If not done already, install package rpart using Tools | Install Packages
     ## If not done already, install package rpart.plot using Tools | Install Packages
 
