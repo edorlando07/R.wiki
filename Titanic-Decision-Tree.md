@@ -34,8 +34,8 @@
 
     ## Plots the decision tree
     rpart.plot(
-            fit, extra = 104, box.palette=list("GnBu"), 
-            branch.lty=3, shadow.col="gray", nn=TRUE
+            fit, extra = 104, box.palette=c("indianred1", "gray"), 
+            branch.lty=3, nn=TRUE
             )
 
     ## The decision tree image can be found at http://rpubs.com/edorlando07/287255
