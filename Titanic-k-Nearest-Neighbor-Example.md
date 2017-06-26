@@ -29,3 +29,20 @@
     fit <- knn(x,x,y)
     sum(y==fit)/length(y)
     1-sum(y==fit)/length(y)
+
+    ## If you wanted to use the test set to compute the Misclassification Error
+    ## the following code to use is below:
+
+    test <- read.csv("TitanicTest.csv", header=TRUE)
+    head(test)
+    test$Fare <- ifelse(is.na(test$Fare) == TRUE, 0, test$Fare)
+    x_test <- test[,c(6,7,9)]
+    x_test
+
+    fit_test <-knn(x,x_test,y)
+    fit_test
+
+    ## The following produces the test set with the prediction in a .csv file
+    x_test$fit_test <- fit_test
+    x_test
+    write.csv(x_test, file = "predictTitanicClassKNN.csv")
