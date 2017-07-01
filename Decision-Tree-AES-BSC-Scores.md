@@ -31,7 +31,7 @@
     head(test)
     tail(test)
 
-    y_test <- test[,c(10)]
+    y_test <- as.factor(test[,c(10)])
     head(y_test)
     x_test <- test[,c(4:9)]
     head(x)
