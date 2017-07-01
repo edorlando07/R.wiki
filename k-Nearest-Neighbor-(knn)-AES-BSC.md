@@ -14,6 +14,10 @@
     setwd("C:/Users/alfred.orlando/Desktop/AES 2017 Study/ClassificationPredictions")
     getwd()
 
+    ## Sets the number of neighbors used in the knn algorithm
+    ## The default is equal to 1
+    k_param <- 1
+
     library(class)
     train<-read.csv("2015AESTrain.csv", header=TRUE)
     head(train)
@@ -28,7 +32,7 @@
 
     ## In knn(), you are supposed to have the (train X, test Y, train Y)  
     ## Here we are simply testing the accuracy on the training set
-    fit <- knn(x,x,y, k = 1)
+    fit <- knn(x,x,y, k = k_param)
     sum(y==fit)/length(y)
     1-sum(y==fit)/length(y)
 
@@ -44,7 +48,7 @@
     x_test <- test[,c(4:9)]
     head(x)
 
-    fit_test <-knn(x,x_test,y, k = 1)
+    fit_test <-knn(x,x_test,y, k = k_param)
     sum(y_test==fit_test)/length(y_test)
     1-sum(y_test==fit_test)/length(y_test)
     fit_test
