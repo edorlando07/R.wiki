@@ -1,3 +1,7 @@
+    ## The following Decision Tree predicts 2016 AES BSC scores using 2015 Q01-Q06 scores.
+    ## The accuracy of the model is 80.1% on the training set and 57.5% on the test set
+    ## The color with the highest count in 2016 was Yellow at 30%    
+
     ## Use knn() in R to fit the 1-nearest neighbor classifier to the 
     ## last column of the data.
     ## If not done already, install package class using Tools | Install Packages
