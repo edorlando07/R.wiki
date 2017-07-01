@@ -1,5 +1,9 @@
     ## The following knn predicts 2016 AES BSC scores using 2015 Q01-Q06 scores.
     ## Using k = 1, the accuracy of the model is 100.0% on the training set and 53.1% on the test set
+    ## Using k = 2, the accuracy of the model is 100.0% on the training set and 53.1% on the test set
+    ## Using k = 3, the accuracy of the model is 100.0% on the training set and 53.1% on the test set
+    ## Using k = 4, the accuracy of the model is 100.0% on the training set and 53.1% on the test set
+    ## Using k = 5, the accuracy of the model is 100.0% on the training set and 53.1% on the test set
     ## The color with the highest count in 2016 was Yellow at 30%    
 
     ## Use knn() in R to fit the 1-nearest neighbor classifier to the 
