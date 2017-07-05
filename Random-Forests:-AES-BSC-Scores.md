@@ -5,6 +5,8 @@
     ## node consider only a random subset of attributes
     ## for splitting instead of all the data.
 
+    ## Accuracy for this data set is about 65 to 66%
+
     ## More information can be found at (minute 7)
     ## https://www.youtube.com/watch?v=-tWS0tN8sW0&index=11&list=PL5D491B8B4645288E
     ## You must install randomForecast()
