@@ -5,7 +5,8 @@ df<-read.csv(file="Arbuthnot.csv", header = TRUE)
 head (df)
 tail(df)
 
-##Load required libraries
+###Load required libraries 
+
 library(dplyr)
 library(ggplot2)
 library(statsr)
