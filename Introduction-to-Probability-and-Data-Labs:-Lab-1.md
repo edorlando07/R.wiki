@@ -1,5 +1,5 @@
 setwd("C:/Users/ed.orlando07/Desktop/DataScience/Coursera/DataScience/02 R Programming")
-getwd()
+getwd()  
 
 df<-read.csv(file="Arbuthnot.csv", header = TRUE)
 head (df)
