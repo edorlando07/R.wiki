@@ -23,3 +23,5 @@
      ##Plot total over time  
      ggplot(data = df, aes(x = year, y = total)) +  
      geom_line()
+
+![Scatterplot - Total Count v Time](http://rpubs.com/edorlando07/303651)
