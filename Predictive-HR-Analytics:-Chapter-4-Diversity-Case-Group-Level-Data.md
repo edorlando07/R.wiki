@@ -47,4 +47,4 @@ PercentMale           | -0.0002739 | 0.0002237  | -1.225  | 0.221        |  -0.0
 
 #### The 2 variables that are statistically significant are LondonOrNot and Function.  To what extent do they contribute?  The Beta vales for our two significant variables are -0.361 for LondonOrNot and 0.166 for Function.  
 
-#### WE have a significantly higher proportion of BAME in our team within the Professional Service functions as compared to Sales teams even wen we take into account that the diversity levels tend to be much higher in our London teams.  This is potentially very useful information given the fact that there tend to be rather large differences in the general population prevalence of BAME across different geographical locations.  
+#### We have a significantly higher proportion of BAME in our team within the Professional Service functions as compared to Sales teams even when we take into account that the diversity levels tend to be much higher in our London teams.  This is potentially very useful information given the fact that there tend to be rather large differences in the general population prevalence of BAME across different geographical locations.  
