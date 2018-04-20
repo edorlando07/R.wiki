@@ -26,14 +26,14 @@ fit <- lm(BAME ~ LondonorNot + Function + GroupSize + NumberFeMaleTeamLeads + Pe
 summary(fit) # show results
 ```
 
-Coefficients:  | Estimate  | Std. Error  | t-value  |  Pr>t |
-------------- | -------------: | -------------: | -------------: | -------------: |
+Coefficients:  | Estimate  | Std. Error  | t-value  |  Pr>t |  Beta  |
+------------- | -------------: | -------------: | -------------: | -------------: | -------------: |
 (Intercept)           | 0.1992030  | 0.0280904  | 7.091   | 3.16e-12 *** |
-LondonorNot           | -0.0851266 |  0.0079754 | -10.674 | < 2e-16 *** |
-Function              | 0.0376668  |  0.0095606 | 3.940   | 8.94e-05 *** |
-GroupSize             | -0.0001020 |  0.0002389 | -0.427  | 0.669 |
-NumberFeMaleTeamLeads | -0.0004358 | 0.0036879  | -0.118  | 0.906 |
-PercentMale           | -0.0002739 | 0.0002237  | -1.225  | 0.221 |
+LondonorNot           | -0.0851266 |  0.0079754 | -10.674 | < 2e-16 ***  |  -0.361026919
+Function              | 0.0376668  |  0.0095606 | 3.940   | 8.94e-05 *** |  0.166045040
+GroupSize             | -0.0001020 |  0.0002389 | -0.427  | 0.669        |  -0.014753540
+NumberFeMaleTeamLeads | -0.0004358 | 0.0036879  | -0.118  | 0.906        |  -0.004115412
+PercentMale           | -0.0002739 | 0.0002237  | -1.225  | 0.221        |  -0.051879505
 
 ###### Residual standard error: 0.1033 on 724 degrees of freedom
 ######  (198 observations deleted due to missingness)
@@ -45,4 +45,6 @@ PercentMale           | -0.0002739 | 0.0002237  | -1.225  | 0.221 |
 
 #### The R-Square is 0.174 which means that 17.4 percent of the variance in BAME prevalence across the teams is accounted for by it shared relationship with the independent variables.  The model's p-value is < 0.001, which means that there is less than 1,000 chance that we would get this result by chance alone, so the model is significant - we should use it!
 
-#### The 2 variables that are statistically significant are LondonOrNot and Function.  
+#### The 2 variables that are statistically significant are LondonOrNot and Function.  To what extent do they contribute?  The Beta vales for our two significant variables are -0.361 for LondonOrNot and 0.166 for Function.  
+
+#### WE have a significantly higher proportion of BAME in our team within the Professional Service functions as compared to Sales teams even wen we take into account that the diversity levels tend to be much higher in our London teams.  This is potentially very useful information given the fact that there tend to be rather large differences in the general population prevalence of BAME across different geographical locations.  
