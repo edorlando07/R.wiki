@@ -40,5 +40,9 @@ PercentMale           | -0.0002739 | 0.0002237  | -1.225  | 0.221 |
 ###### Multiple R-squared:  0.174,	Adjusted R-squared:  0.1682 
 ###### F-statistic: 30.49 on 5 and 724 DF,  p-value: < 2.2e-16
 
-## Summary of Results (exact quotes from pages 139 - 142)
+## Summary of Results 
+###### (exact quotes from pages 139 - 142)
+
 #### The R-Square is 0.174 which means that 17.4 percent of the variance in BAME prevalence across the teams is accounted for by it shared relationship with the independent variables.  The model's p-value is < 0.001, which means that there is less than 1,000 chance that we would get this result by chance alone, so the model is significant - we should use it!
+
+#### The 2 variables that are statistically significant are LondonOrNot and Function.  
